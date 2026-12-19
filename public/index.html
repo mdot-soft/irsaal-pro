@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#082b5b"><title>IRSAAL PRO | by M DOT SOFT</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><img src="/irsaal-pro-logo.png" alt="IRSAAL PRO logo"><span>IRSAAL <b>PRO</b></span></div>
+    <div class="workspace">WORKSPACE <small>Business account</small></div>
+    <nav><a class="active" href="#overview">▦ &nbsp; Overview</a><a href="#contacts">♙ &nbsp; Contacts</a><a href="#campaigns">➤ &nbsp; Campaigns</a><a href="#templates">▤ &nbsp; Templates</a><a href="#reports">▥ &nbsp; Reports</a><a href="#settings">⚙ &nbsp; Settings</a></nav>
+    <div class="sidebar-foot">by <strong>M DOT SOFT</strong><small>Smart Messaging. Simplified Business.</small></div>
+  </aside>
+  <main>
+    <header><div><p class="eyebrow">BUSINESS MESSAGING PLATFORM</p><h1>Dashboard</h1><p class="muted">Manage your contacts and messaging campaigns.</p></div><button class="connect" id="connectBtn">Connect WhatsApp</button></header>
+    <section class="notice"><strong>Getting started</strong><span>Connect an official WhatsApp Business Platform account to send approved messages. This starter dashboard uses demo data until API credentials are configured.</span></section>
+    <section class="stats" id="overview"><article><span>Total contacts</span><strong>0</strong><small>Import a consent-based contact list</small></article><article><span>Campaigns</span><strong>0</strong><small>No campaigns created yet</small></article><article><span>Messages sent</span><strong>0</strong><small>Delivery reports appear here</small></article><article><span>WhatsApp status</span><strong class="pending">Not connected</strong><small>Official API connection required</small></article></section>
+    <section class="grid">
+      <article class="panel" id="campaigns"><div class="panel-head"><div><h2>Campaigns</h2><p class="muted">Create and monitor messaging campaigns.</p></div><button class="primary" id="newCampaign">＋ New campaign</button></div><div class="empty"><div class="empty-icon">➤</div><h3>No campaigns yet</h3><p>Your campaigns will appear here after you create one.</p></div></article>
+      <article class="panel" id="contacts"><div class="panel-head"><div><h2>Contact list</h2><p class="muted">Import contacts who have opted in.</p></div></div><label class="upload">＋ Import CSV file<input type="file" id="csvFile" accept=".csv,text/csv" hidden></label><p class="hint" id="importStatus">CSV preview only in this starter. No messages are sent.</p><div class="contact-tip">Keep a record of customer consent and provide a clear opt-out method.</div></article>
+    </section>
+    <section class="panel lower" id="templates"><h2>Before sending</h2><div class="checks"><span>✓ Use approved message templates when required</span><span>✓ Message only opted-in recipients</span><span>✓ Respect opt-outs and WhatsApp quality limits</span><span>✓ Follow Meta Business Messaging policies</span></div></section>
+    <footer>IRSAAL PRO · by M DOT SOFT · Demo starter build</footer>
+  </main>
+  <dialog id="campaignDialog"><form method="dialog" class="dialog"><button class="close" aria-label="Close">×</button><p class="eyebrow">NEW CAMPAIGN</p><h2>Create campaign</h2><label>Campaign name<input required placeholder="e.g. New year greeting"></label><label>Message template name<input required placeholder="Meta-approved template name"></label><p class="hint">Sending is disabled until the official WhatsApp Cloud API and approved templates are configured.</p><button class="primary" value="close">Save draft</button></form></dialog>
+  <script src="/app.js"></script>
+</body></html>
